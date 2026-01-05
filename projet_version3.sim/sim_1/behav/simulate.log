@@ -1,0 +1,11 @@
+Vivado Simulator 2017.2
+Time resolution is 1 ps
+Note: Début du test de filtrage d'image Lena
+Time: 0 ps  Iteration: 0  Process: /tb_lena_filter/image_process  File: C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/tb/tb_lena_filter.vhd
+Note: Lecture de l'image d'entrée...
+Time: 110 ns  Iteration: 0  Process: /tb_lena_filter/image_process  File: C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/tb/tb_lena_filter.vhd
+ERROR: File data/Lena128x128g_8bits.dat is not open. Cannot call endfile on it
+Time: 110 ns  Iteration: 0  Process: /tb_lena_filter/image_process
+  File: C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/tb/tb_lena_filter.vhd
+
+HDL Line: C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/tb/tb_lena_filter.vhd:117

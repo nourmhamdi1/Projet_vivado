@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  "../../../../../../Downloads/Projet_Filtre2D_Final_100_Conforme/src/delay_line.vhd"
+vhdl xil_defaultlib  "../../../../../../Downloads/Projet_Filtre2D_Final_100_Conforme/src/filter_pipeline.vhd"
+vhdl xil_defaultlib  "../../../../../../Downloads/Projet_Filtre2D_Final_100_Conforme/src/memory_cache.vhd"
+vhdl xil_defaultlib  "../../../../../../Downloads/Projet_Filtre2D_Final_100_Conforme/src/top_filter.vhd"
+vhdl xil_defaultlib  "../../../../../../Downloads/Projet_Filtre2D_Final_100_Conforme/tb/tb_lena_filter.vhd"
+
+# Do not sort compile order
+nosort

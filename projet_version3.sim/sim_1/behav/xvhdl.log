@@ -1,0 +1,10 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/src/delay_line.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity delay_line
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/src/filter_pipeline.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity filter_pipeline
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/src/memory_cache.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity memory_cache
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/src/top_filter.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity top_filter
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/lenovo/Downloads/Projet_Filtre2D_Final_100_Conforme/tb/tb_lena_filter.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity tb_lena_filter

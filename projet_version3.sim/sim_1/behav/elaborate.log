@@ -1,0 +1,20 @@
+Vivado Simulator 2017.2
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2017.2/bin/unwrapped/win64.o/xelab.exe -wto 9dd782125f084d8490d81db57aca642a --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_lena_filter_behav xil_defaultlib.tb_lena_filter -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_textio
+Compiling package ieee.numeric_std
+Compiling architecture delay_line_arch of entity xil_defaultlib.delay_line [delay_line_default]
+Compiling architecture memory_cache_arch of entity xil_defaultlib.memory_cache [memory_cache_default]
+Compiling architecture filter_pipeline_arch of entity xil_defaultlib.filter_pipeline [filter_pipeline_default]
+Compiling architecture top_filter_arch of entity xil_defaultlib.top_filter [top_filter_default]
+Compiling architecture arch_tb_lena_filter of entity xil_defaultlib.tb_lena_filter
+Built simulation snapshot tb_lena_filter_behav
